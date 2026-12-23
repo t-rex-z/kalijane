@@ -283,7 +283,7 @@ export default function MobilePage(){
 
 
             <div className='mShopButton'  onClick={() => {
-                            window.open("https://fr.ulule.com/kali-jane/?utm_campaign=presale_236082&utm_source=shared-from-Ulule-success-modal-on---http.referer--&utm_medium=uluid_6810322", "_blank");
+                            window.open("https://buy.stripe.com/dRm28raBgbDEbkN1Sb33W02", "_blank");
                         }}>
                 <TbShoppingCartShare />
             </div>
@@ -307,7 +307,7 @@ export default function MobilePage(){
                 <PageBlock >
                     <div className="mHomeBlock" ref={CbHomeBlockTrackingRef}>
                         <div className='mPrecoButton'  onClick={() => {
-                            window.open("https://fr.ulule.com/kali-jane/?utm_campaign=presale_236082&utm_source=shared-from-Ulule-success-modal-on---http.referer--&utm_medium=uluid_6810322", "_blank");
+                            window.open("https://buy.stripe.com/dRm28raBgbDEbkN1Sb33W02", "_blank");
                         }}></div>
                     </div>
                 </PageBlock>
@@ -412,8 +412,8 @@ export default function MobilePage(){
                             <div className='mLibrairieTitle'></div>
                             <div className='mLibrairieItem' 
                              onClick={() => {
-                            window.open("https://fr.ulule.com/kali-jane/?utm_campaign=presale_236082&utm_source=shared-from-Ulule-success-modal-on---http.referer--&utm_medium=uluid_6810322", "_blank");
-                        }}
+                                window.open("https://buy.stripe.com/dRm28raBgbDEbkN1Sb33W02", "_blank");
+                            }}
                             >
                                 <div className="mTome1">
                                     

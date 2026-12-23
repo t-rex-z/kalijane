@@ -237,7 +237,7 @@ export default function MainPage(){
                 <PageBlock >
                     <div className="homeBlock" ref={CbHomeBlockTrackingRef}>
                         <div className='precoBlock' onClick={() => {
-                            window.open("https://fr.ulule.com/kali-jane/?utm_campaign=presale_236082&utm_source=shared-from-Ulule-success-modal-on---http.referer--&utm_medium=uluid_6810322", "_blank");
+                            window.open("https://buy.stripe.com/dRm28raBgbDEbkN1Sb33W02", "_blank");
                         }}>
 
                         </div>
@@ -356,7 +356,7 @@ export default function MainPage(){
                                     <div className='librairieLivres' style={{height: '80%'}}>
                                         <div className='librairieItem' 
                                         onClick={()=>{
-                                            window.open("https://fr.ulule.com/kali-jane/?utm_campaign=presale_236082&utm_source=shared-from-Ulule-success-modal-on---http.referer--&utm_medium=uluid_6810322", "_blank");
+                                            window.open("https://buy.stripe.com/dRm28raBgbDEbkN1Sb33W02", "_blank");
                                         }}
                                         >
                                             <div className="tome1"></div>
@@ -370,24 +370,28 @@ export default function MainPage(){
                                     </div>
                                   
                                 </div>
-                                <div 
-                                className='preco'
-                                onClick={()=>{
-                                    window.open("https://fr.ulule.com/kali-jane/?utm_campaign=presale_236082&utm_source=shared-from-Ulule-success-modal-on---http.referer--&utm_medium=uluid_6810322", "_blank");
-                                }}
-                                onMouseEnter={()=>{
-                                    setOnLibraryPrecoEnter(true);
-                                }}
-                                onMouseLeave={()=>{
-                                    setOnLibraryPrecoEnter(false);
-                                }}
-                                >
-                                    <div className='precoBig'>
-                                        <span>PRECOMMANDES</span>
-                                        
+                                {
+                                    /*
+                                    <div 
+                                    className='preco'
+                                    onClick={()=>{
+                                        window.open("https://buy.stripe.com/dRm28raBgbDEbkN1Sb33W02", "_blank");
+                                    }}
+                                    onMouseEnter={()=>{
+                                        setOnLibraryPrecoEnter(true);
+                                    }}
+                                    onMouseLeave={()=>{
+                                        setOnLibraryPrecoEnter(false);
+                                    }}
+                                    >
+                                        <div className='precoBig'>
+                                            <span>COMMANDER</span>
+                                            
+                                        </div>
+                                        <div id='precoArrow' className={'precoArrow' + (onLibraryPrecoEnter ? "Hover" : "")}></div>
                                     </div>
-                                    <div id='precoArrow' className={'precoArrow' + (onLibraryPrecoEnter ? "Hover" : "")}></div>
-                                </div>
+                                    */
+                                }
                             </div>
                             
                         </div>
